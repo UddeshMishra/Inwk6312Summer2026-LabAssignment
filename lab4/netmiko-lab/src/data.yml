@@ -1,0 +1,5 @@
+hostname: R1
+loopback_ip: 1.1.1.1
+loopback_mask: 255.255.255.255
+interface: Loopback0
+description: Configured using Jinja2
